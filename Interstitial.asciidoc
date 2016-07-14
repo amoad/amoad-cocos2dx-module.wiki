@@ -26,28 +26,7 @@ image:https://github.com/amoad/amoad-ios-sdk/wiki/Images/InterstitialPortraitDia
 閉じるボタン::
 広告のランディングページへ遷移せず、全画面モードを解除します。
 
-NOTE: デベロッパは広告がクリックされたか、
-閉じるボタンを押されたかをコールバックにより
-知ることができます
-（Unityプラグイン、
-Cocos2d-xモジュールは
-コールバックに対応していません）。
-
 NOTE: 広告取得エラーの場合、インタースティシャル広告は表示されません。
-
-== 対象プラグイン
-
-[options="header"]
-|===
-|プラグイン |対応状況 |マニュアル |サンプルコード
-|なし（AMoAd SDK） |対応済み |link:InterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/DisplayInterstitial/[あり]
-|Unityプラグイン |対応済み |link:UnityInterstitialCodingGuide[あり] |link:https://github.com/amoad/amoad-ios-sdk/tree/master/Samples/UnityPlugin/[あり]
-|link:Cocos2d-xモジュール |対応済み |link:Cocos2dxInterstitialCodingGuide[あり] |なし（担当営業までお問合せください）
-|AdMobメディエーション アダプタ |未対応（開発中） |- |-
-|===
-
-NOTE: 広告の表示には、AMoAd SDKが必要です。 +
-SDKの導入については、link:Install[インストールガイド]をご参照ください。
 
 == カスタマイズ
 パネル、リンクボタン、閉じるボタンの画像を自由にカスタマイズすることができます。
