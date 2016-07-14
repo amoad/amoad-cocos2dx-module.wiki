@@ -1,4 +1,4 @@
-# ネイティブHTML広告 実装ガイド for Cocos2d-x Module
+# ネイティブHTML広告 実装ガイド
 
 ## 実装例
 [NativeHtmlScene.cpp](https://github.com/amoad/amoad-cocos2dx-module/blob/master/AMoAdCocos2dxModuleDemo/Classes/NativeHtmlScene.cpp)
