@@ -1,7 +1,7 @@
 :toc: macro
 :toc-title: 目次
 
-= AMoAd Cocos2d-x Module Guide
+= インライン広告 実装ガイド
 
 :numbered:
 :sectnums:
