@@ -1,14 +1,14 @@
 ### インストール
-- [インストールガイド](https://github.com/amoad/amoad-cocos2dx-module/wiki/Install)
+- [インストールガイド](Install)
 
 ### インライン広告
-- [概要](https://github.com/amoad/amoad-cocos2dx-module/wiki/Inline)
-- [実装ガイド](https://github.com/amoad/amoad-cocos2dx-module/wiki/CodingGuide)
+- [概要](Inline)
+- [実装ガイド](CodingGuide)
 
 ### インタースティシャル広告
-- [概要](https://github.com/amoad/amoad-cocos2dx-module/wiki/Interstitial)
-- [実装ガイド](https://github.com/amoad/amoad-cocos2dx-module/wiki/InterstitialCodingGuide)
+- [概要](Interstitial)
+- [実装ガイド](InterstitialCodingGuide)
 
 ### ネイティブHTML広告
-- [概要](https://github.com/amoad/amoad-cocos2dx-module/wiki/NativeHtml)
-- [実装ガイド](https://github.com/amoad/amoad-cocos2dx-module/wiki/NativeHtmlCodingGuide)
+- [概要](NativeHtml)
+- [実装ガイド](NativeHtmlCodingGuide)
