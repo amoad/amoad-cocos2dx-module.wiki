@@ -1,5 +1,5 @@
 ## インストール
-- [Cocos2d-xモジュール](https://github.com/amoad/amoad-cocos2dx-module/wiki/Cocos2dxInstall)
+- [インストールガイド](https://github.com/amoad/amoad-cocos2dx-module/wiki/Install)
 
 ## ディスプレイ広告
 ### インライン
