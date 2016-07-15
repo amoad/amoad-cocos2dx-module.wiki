@@ -88,17 +88,9 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 1. TargetのBuild Settingsタブを開き、LinkingカテゴリのOther Linker Flagsに「-ObjC」を設定する
 
 ### Android
+1. ダウンロードしたZIPファイルのデモプロゼックトを開発ツールで開く。  
+・ Eclipseで「../AMoAdNativeCocos2dxDemo/proj.android/」をFile>Importする。  
+・ AndroidStudioで「../AMoAdNativeCocos2dxDemo/proj.android-studio/」をFile>Openする。  
 
-#### Android Studio
-1. AndroidStudioで「AMoAdCocos2dxModuleDemo/pro.android-studio」プロジェクトを開く
-2. cocosコマンドでデモアプリを起動する
-
-`$proj.andorid-studio> cocos run -p android --android-studio`
-
-#### Eclipse
-1. Eclipseで「libcocos2dx」をインポートする
-2. Eclipseで「google-play-services_lib」をインポートする
-3. Eclipseで「AMoAdCocos2dxModuleDemo」をインポートする
-4. cocosコマンドでデモアプリを起動する
-
-`$proj.andorid> cocos run -p android`
+2. AndroidプロジェックトでGooglePlayerServiceを設定する。
+   ([GooglePlayerService設定方法](https://developers.google.com/android/guides/setup#add_google_play_services_to_your_project))
