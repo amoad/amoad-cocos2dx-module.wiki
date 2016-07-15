@@ -1,8 +1,7 @@
 # AMoAd Cocos2d-x Module Guide
 
 ### インストール
-- [iOSインストールガイド](Install)
-- [Androidインストールガイド](AndroidInstall)
+- [インストールガイド](Install)
 
 ### インライン広告
 - [概要](Inline)
