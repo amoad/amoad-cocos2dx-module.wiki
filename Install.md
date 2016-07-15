@@ -92,7 +92,6 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 #### Android Studio
 1. AndroidStudioで「AMoAdCocos2dxModuleDemo/pro.android-studio」プロジェクトを開く
 2. cocosコマンドでデモアプリを起動する
-
 `$proj.andorid-studio> cocos run -p android --android-studio`
 
 #### Eclipse
