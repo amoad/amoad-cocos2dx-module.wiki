@@ -91,18 +91,19 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 #### 1.Android StudioのプロジェクトをExportする
 #### 2.Google Play Servicesを設定する
 
+
+/Your Project/app/build.gradleファイルに以下の内容を追加する
 ```
-/Your Project/app/build.gradle
+compile 'com.google.android.gms:play-services:8.1.0'
+```
 
-追加→ compile 'com.google.android.gms:play-services:8.1.0'
-
-/Your Project/app/AndroidManifest.xml
-
-追加→ <application..>
-        <meta-data android:name="com.google.android.gms.version"
-            android:value="@integer/google_play_services_version" />
-        ...
-      </application>
+/Your Project/app/AndroidManifest.xmlファイルに以下の内容を追加する
+```
+<application..>
+  <meta-data android:name="com.google.android.gms.version"
+    android:value="@integer/google_play_services_version" />
+  ...
+</application>
 ```
 #### 3.AMoAdCocos2dxModuleDemoフォルダ以下のファイルを次のとおりコピーする
 ```
