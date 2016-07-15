@@ -92,6 +92,7 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 #### Android Studio
 1. AndroidStudioで「AMoAdCocos2dxModuleDemo/pro.android-studio」プロジェクトを開く
 2. cocosコマンドでデモアプリを起動する
+
 `$proj.andorid-studio> cocos run -p android --android-studio`
 
 #### Eclipse
@@ -99,4 +100,5 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 2. Eclipseで「google-play-services_lib」をインポートする
 3. Eclipseで「AMoAdCocos2dxModuleDemo」をインポートする
 4. cocosコマンドでデモアプリを起動する
+
 `$proj.andorid> cocos run -p android`
