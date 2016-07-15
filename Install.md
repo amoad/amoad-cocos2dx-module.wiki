@@ -93,9 +93,9 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 
 ```
 /Your Project/app/build.gradle
-    → compile 'com.google.android.gms:play-services:8.1.0'追加
+追加→ compile 'com.google.android.gms:play-services:8.1.0'
 /Your Project/app/AndroidManifest.xml
-    → <application..>
+追加→ <application..>
         <meta-data android:name="com.google.android.gms.version"
             android:value="@integer/google_play_services_version" />
         ...
