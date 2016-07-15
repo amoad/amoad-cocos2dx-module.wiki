@@ -88,9 +88,32 @@ TargetのLinked Frameworks and Librariesに、＋ボタンで以下のライブ�
 1. TargetのBuild Settingsタブを開き、LinkingカテゴリのOther Linker Flagsに「-ObjC」を設定する
 
 ### Android
-1. ダウンロードしたZIPファイルのデモプロゼックトを開発ツールで開く。  
-・ Eclipseで「../AMoAdNativeCocos2dxDemo/proj.android/」をFile>Importする。  
-・ AndroidStudioで「../AMoAdNativeCocos2dxDemo/proj.android-studio/」をFile>Openする。  
+#### 1.Android StudioのプロジェクトをExportする
+#### 2.Google Play Servicesを設定する
 
-2. AndroidプロジェックトでGooglePlayerServiceを設定する。
-   ([GooglePlayerService設定方法](https://developers.google.com/android/guides/setup#add_google_play_services_to_your_project))
+```
+/Your Project/app/build.gradle
+    → compile 'com.google.android.gms:play-services:8.1.0'追加
+/Your Project/app/AndroidManifest.xml
+    → <application..>
+        <meta-data android:name="com.google.android.gms.version"
+            android:value="@integer/google_play_services_version" />
+        ...
+      </application>
+```
+#### 3.AMoAdCocos2dxModuleDemoフォルダ以下のファイルを次のとおりコピーする
+```
+Classes/AMoAdCocos2dxModule.h 
+    → /Your Project/Classes/AMoAdCocos2dxModule.h
+
+Classes/AMoAdNativeCocos2dxModule.h 
+    → /Your Project/Classes/AMoAdNativeCocos2dxModule.h
+
+proj.andorid-studio/app/libs/AMoAd.jar
+    → /Your Project/app/libs/
+
+proj.andorid-studio/app/libs/AMoAdCocos2dxModule.jar
+    → /Your Project/app/libs/
+proj.andorid-studio/app/res/drawable-mdpi/全ファイル
+    → /Your Project/app/res/drawable-mdpi/
+```
