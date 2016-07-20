@@ -6,7 +6,7 @@
 ## デバッグ
 > loadメソッドに以下のJSON文字列を渡すことで、広告の枠線を表示することができます。
 
-<img width="160" height="284" src="https://github.com/amoad/amoad-native-ios-sdk/raw/master/docs/res/ScreenShot01D.png">
+<img width="160" height="284" src="https://github.com/amoad/amoad-ios-sdk/wiki/Images/native_html_d.png">
 
 ```c++
 // DEBUG 枠線が表示されます
