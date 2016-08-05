@@ -1,3 +1,7 @@
+<div>
+<img width="172" height="61" src="http://www.amoad.com/images/logo.png">
+</div>
+
 # AMoAd Cocos2d-x Module Guide
 
 ### インストール
@@ -15,6 +19,3 @@
 - [概要](NativeHtml)
 - [実装ガイド](NativeHtmlCodingGuide)
 
-<div align="center">
-<img width="172" height="61" src="http://www.amoad.com/images/logo.png">
-</div>
