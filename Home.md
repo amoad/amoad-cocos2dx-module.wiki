@@ -18,4 +18,3 @@
 ### ネイティブHTML広告
 - [概要](NativeHtml)
 - [実装ガイド](NativeHtmlCodingGuide)
-
